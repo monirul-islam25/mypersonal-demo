@@ -1,14 +1,387 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>my first github code</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hafez Mohammad Monirul Islam</title>
+<meta name="description" content="Personal website of Hafez Mohammad Monirul Islam, Chattogram, Bangladesh. Personal websites, online application support, document and computer support.">
+<meta name="theme-color" content="#0E4D44">
+<link rel="canonical" href="https://monirul-islam25.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hafez Mohammad Monirul Islam">
+<meta property="og:title" content="Hafez Mohammad Monirul Islam">
+<meta property="og:description" content="Clean Work, Sincere Effort. Personal websites, online application support, document and computer support.">
+<meta property="og:url" content="https://monirul-islam25.github.io/">
+<meta property="og:image" content="https://monirul-islam25.github.io/photo.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Hafez Mohammad Monirul Islam">
+<meta name="twitter:description" content="Clean Work, Sincere Effort.">
+<meta name="twitter:image" content="https://monirul-islam25.github.io/photo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=DM+Sans:wght@400;500;700&family=Hind+Siliguri:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0B1714; --surface:#10211C; --ink:#EAF3F0; --muted:#A3B9B2; --line:#26423B;
+  --brand:#0E4D44; --brand-ink:#FFFFFF; --soft:#142B24; --gold:#E0B25A;
+  --serif:"Fraunces",Georgia,"Times New Roman",serif;
+  --sans:"DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color-scheme:dark;
+  box-sizing:border-box;
+}
+:root[lang="bn"]{
+  --serif:"Hind Siliguri","Noto Sans Bengali","Kalpurush",sans-serif;
+  --sans:"Hind Siliguri","Noto Sans Bengali","Kalpurush",sans-serif;
+}
+html{scroll-behavior:smooth;scroll-padding-top:calc(3.6rem + env(safe-area-inset-top,0px))}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.7 var(--sans)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+section{padding:4rem 0}
+h1,h2,h3{font-family:var(--serif);line-height:1.2;margin:0}
+h2{font-size:clamp(1.7rem,4vw,2.3rem);margin-bottom:1.5rem}
+
+.hero{background:var(--brand);color:var(--brand-ink);padding:1rem 0 5rem}
+
+.nav{position:fixed;top:0;left:0;right:0;z-index:30;padding-top:env(safe-area-inset-top,0px);
+  background:rgba(11,23,20,.88);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:.75rem;height:3.6rem}
+.nav .brand{font:700 1.25rem var(--serif);color:var(--gold);text-decoration:none;flex:none;border:1.5px solid var(--gold);border-radius:.5rem;padding:.1rem .5rem}
+.nav .links{display:flex;gap:.25rem;flex:1;overflow-x:auto;scrollbar-width:none}
+.nav .links::-webkit-scrollbar{display:none}
+.nav .links a{text-decoration:none;white-space:nowrap;font-weight:500;font-size:.95rem;padding:.4rem .75rem;border-radius:2rem;color:var(--muted)}
+.nav .links a:hover{color:var(--ink);background:var(--soft)}
+.nav .links a[hidden]{display:none}
+.nav button{flex:none;background:none;border:1px solid var(--gold);color:var(--gold);border-radius:2rem;padding:.3rem .9rem;font:inherit;font-size:.9rem;cursor:pointer}
+.nav button:hover{background:var(--gold);color:#1a1405}
+.top{padding:4.5rem 0 3rem;font-weight:500}
+.hero-grid{display:grid;gap:2.5rem;align-items:center}
+@media(min-width:820px){.hero-grid{grid-template-columns:1fr 300px}}
+.hero .greet{font-size:1.15rem;opacity:.9;margin:0 0 1.25rem}
+.hero h1{font-size:clamp(2.3rem,8vw,5rem);font-weight:700;max-width:14ch;letter-spacing:-.02em;line-height:1.1}
+:root[lang="bn"] .hero h1{letter-spacing:0;line-height:1.25;max-width:16ch}
+.hero .tag{margin:1.75rem 0 2rem;font-family:var(--serif);font-size:clamp(1.2rem,3vw,1.6rem);font-weight:500;opacity:.95;border-left:3px solid var(--gold);padding-left:1rem}
+.btn{display:inline-block;font:700 1rem var(--sans);text-decoration:none;border:0;cursor:pointer;
+  padding:.85rem 1.5rem;border-radius:.6rem;background:var(--gold);color:#1a1405}
+.btn:hover{filter:brightness(1.08)}
+.photo{position:relative;margin:0;width:min(260px,70vw);aspect-ratio:4/5;border-radius:1rem;border:3px solid var(--gold);background:rgba(255,255,255,.12);display:grid;place-items:center;overflow:hidden;font:700 3rem var(--serif);justify-self:start}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+
+.rise{opacity:0;transform:translateY(22px);animation:rise .8s cubic-bezier(.2,.7,.2,1) forwards}
+.d1{animation-delay:.1s}.d2{animation-delay:.3s}.d3{animation-delay:.55s}.d4{animation-delay:.8s}.d5{animation-delay:.45s}
+@keyframes rise{to{opacity:1;transform:none}}
+
+.about p{max-width:42rem;font-size:1.15rem;color:var(--muted)}
+.about p:first-of-type{color:var(--ink)}
+
+.list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.list li{padding:1.1rem 0;border-bottom:1px solid var(--line);font-family:var(--serif);font-size:1.35rem;font-weight:500}
+.split{display:grid;gap:3rem}
+@media(min-width:820px){.split{grid-template-columns:1fr 1fr}}
+#services{padding-top:0}
+
+.why{background:var(--soft)}
+.why ul{list-style:none;margin:0;padding:0;display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr))}
+.why li{font-family:var(--serif);font-size:1.3rem;font-weight:500;padding-left:1rem;border-left:3px solid var(--gold)}
+
+.profiles{display:flex;flex-wrap:wrap;gap:.6rem}
+.profiles a{display:inline-flex;align-items:center;gap:.55rem;text-decoration:none;border:1px solid var(--line);background:var(--surface);padding:.5rem 1rem;border-radius:2rem;font-weight:500}
+.profiles a:hover{border-color:var(--gold);color:var(--gold)}
+.profiles svg{width:1.2rem;height:1.2rem;fill:currentColor;flex:none}
+
+.contact{background:var(--surface);border-top:1px solid var(--line)}
+.contact p.lead{max-width:36rem;color:var(--muted);margin:-.5rem 0 1.75rem}
+form{display:grid;gap:1rem;max-width:36rem}
+label{display:grid;gap:.35rem;font-weight:500}
+input,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:.6rem;padding:.75rem .9rem;width:100%}
+textarea{min-height:8rem;resize:vertical}
+form .btn{justify-self:start}
+.note{min-height:1.4rem;font-size:.95rem;color:var(--muted);margin:0}
+
+.comments{border-top:1px solid var(--line)}
+.comments p.lead{max-width:36rem;color:var(--muted);margin:-.5rem 0 1.75rem}
+footer{padding:2.5rem 0;color:var(--muted);font-size:.95rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 2rem}
+footer p{margin:0}
+
+.wa{position:fixed;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));z-index:20;
+  display:flex;align-items:center;gap:.55rem;background:#25D366;color:#06301a;text-decoration:none;
+  font-weight:700;padding:.75rem 1.1rem;border-radius:3rem;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.wa svg{width:1.5rem;height:1.5rem;fill:currentColor}
+.wa:hover{filter:brightness(1.06)}
+@media(max-width:480px){.wa span{display:none}.wa{padding:.9rem}}
+
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rise{animation:none;opacity:1;transform:none}
+}
+</style>
 </head>
 <body>
-    <div>
-        <h1>Hello, I am Monirul Islam</h1>
-        <p>This is my first GitHub code.</p>
+
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Top">HM</a>
+    <div class="links">
+      <a href="#about" data-i18n="navAbout">About</a>
+      <a href="#services" data-i18n="navServ">Services</a>
+      <a href="#why" data-i18n="navWhy">Why me</a>
+      <a href="#contact" data-i18n="navContact">Contact</a>
+      <a href="#comments" id="navComments" data-i18n="navComments" hidden>Comments</a>
     </div>
+    <button id="lang" type="button" aria-label="Switch language">বাংলা</button>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="top">
+      <span data-i18n="loc">Chattogram, Bangladesh</span>
+    </div>
+    <div class="hero-grid">
+      <div>
+        <p class="greet rise d1" data-i18n="greet">Assalamu Alaikum.</p>
+        <h1 class="rise d2" data-i18n="name">Hafez Mohammad Monirul Islam</h1>
+        <p class="tag rise d3" data-i18n="tag">Clean Work, Sincere Effort.</p>
+        <a class="btn rise d4" href="#contact" data-i18n="cta">Get in touch</a>
+      </div>
+            <figure class="photo rise d5" id="photo"><span>HM</span><img src="photo.jpg" alt="Hafez Mohammad Monirul Islam" onerror="this.remove()"></figure>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="about" id="about">
+    <div class="wrap">
+      <h2 data-i18n="aboutH">About</h2>
+      <p data-i18n="about1">This is the personal website of Hafez Mohammad Monirul Islam, a student based in Chattogram, Bangladesh.</p>
+      <p data-i18n="about2">Alongside my studies, I provide simple and reliable support for personal websites, online applications, documents, and essential computer-related tasks.</p>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap split">
+      <div>
+        <h2 data-i18n="servH">Services</h2>
+        <ul class="list">
+          <li data-i18n="s1">Personal Website</li>
+          <li data-i18n="s2">Online Application Support</li>
+          <li data-i18n="s3">Document &amp; Computer Support</li>
+        </ul>
+      </div>
+      <div>
+        <h2 data-i18n="profH">Profiles</h2>
+        <nav class="profiles" id="profiles" aria-label="Profiles"></nav>
+      </div>
+    </div>
+  </section>
+
+  <section class="why" id="why">
+    <div class="wrap">
+      <h2 data-i18n="whyH">Why choose me</h2>
+      <ul>
+        <li data-i18n="w1">Clean &amp; Organized</li>
+        <li data-i18n="w2">Careful Work</li>
+        <li data-i18n="w3">Timely Response</li>
+        <li data-i18n="w4">Honest &amp; Sincere</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2 data-i18n="contH">Get in touch</h2>
+      <p class="lead" data-i18n="lead">For any service-related inquiry, please send a message. A reply will be given as soon as possible, In Sha Allah.</p>
+      <form id="form" novalidate>
+        <label><span data-i18n="fName">Your name</span>
+          <input id="name" type="text" autocomplete="name" required>
+        </label>
+        <label><span data-i18n="fNeed">What do you need?</span>
+          <input id="need" type="text" data-i18n-ph="phNeed" placeholder="e.g. a personal website" required>
+        </label>
+        <label><span data-i18n="fMsg">Message</span>
+          <textarea id="msg" required></textarea>
+        </label>
+        <button class="btn" type="submit" data-i18n="send">Send via WhatsApp</button>
+        <p class="note" id="note" role="status"></p>
+      </form>
+    </div>
+  </section>
+  <section class="comments" id="comments" hidden>
+    <div class="wrap">
+      <h2 data-i18n="comH">Comments</h2>
+      <p class="lead" data-i18n="comLead">Leave a comment below. A GitHub account is needed to comment.</p>
+      <div id="giscus-box"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p data-i18n="copy">&copy; 2026 Hafez Mohammad Monirul Islam</p>
+      <p data-i18n="loc">Chattogram, Bangladesh</p>
+    </div>
+    <p data-i18n="foot">Clean &bull; On Time &bull; Sincere</p>
+  </div>
+</footer>
+
+<a class="wa" id="wa" href="#" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 2a8 8 0 1 1-4.2 14.8l-.4-.2-2.9.8.8-2.8-.3-.4A8 8 0 0 1 12 4zM9 7.8c-.4 0-.9.4-1 1.1-.2 1.2 1.4 3.6 3.2 4.7 1.6 1 3 1 3.7.4.4-.4.5-1 .4-1.3l-1.8-.9c-.3-.1-.5 0-.7.2l-.5.6c-.2.2-.4.2-.6.1-.9-.4-2-1.4-2.4-2.2-.1-.2 0-.4.1-.5l.4-.5v-.5L9.5 8c-.1-.1-.3-.2-.5-.2z"/></svg>
+  <span data-i18n="waBtn">WhatsApp</span>
+</a>
+
+<script>
+
+var WHATSAPP_NUMBER = "8801343145082";
+var PROFILES = [
+  ["WhatsApp","https://wa.me/" + WHATSAPP_NUMBER,"whatsapp"],
+  ["Gmail","mailto:mohammadmonirulislam2503@gmail.com","mail"],
+  ["Facebook","https://facebook.com/profile.php?id=61585671624439","facebook"],
+  ["GitHub","https://github.com/monirul-islam25","github"],
+  ["YouTube","https://youtube.com/@hmmonirulislam-h2e","youtube"],
+  ["LinkedIn","https://www.linkedin.com/in/mohammad-monirul-islam25","linkedin"]
+];
+var ICONS = {
+  whatsapp:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 2a8 8 0 1 1-4.2 14.8l-.4-.2-2.9.8.8-2.8-.3-.4A8 8 0 0 1 12 4zM9 7.8c-.4 0-.9.4-1 1.1-.2 1.2 1.4 3.6 3.2 4.7 1.6 1 3 1 3.7.4.4-.4.5-1 .4-1.3l-1.8-.9c-.3-.1-.5 0-.7.2l-.5.6c-.2.2-.4.2-.6.1-.9-.4-2-1.4-2.4-2.2-.1-.2 0-.4.1-.5l.4-.5v-.5L9.5 8c-.1-.1-.3-.2-.5-.2z"/></svg>',
+  mail:'<svg viewBox="0 0 24 24" aria-hidden="true" style="fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6.5L22 7"/></svg>',
+  facebook:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg>',
+  github:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>',
+  linkedin:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>',
+  youtube:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg>'
+};
+
+var GOATCOUNTER_CODE = "";
+
+var GISCUS = { repo:"", repoId:"", category:"Comments", categoryId:"" };
+
+var T = {
+  en:{
+    title:"Hafez Mohammad Monirul Islam",
+    loc:"Chattogram, Bangladesh",
+    navAbout:"About", navServ:"Services", navWhy:"Why me", navContact:"Contact", navComments:"Comments",
+    greet:"Assalamu Alaikum.", name:"Hafez Mohammad Monirul Islam",
+    tag:"Clean Work, Sincere Effort.", cta:"Get in touch",
+    aboutH:"About",
+    about1:"This is the personal website of Hafez Mohammad Monirul Islam, a student based in Chattogram, Bangladesh.",
+    about2:"Alongside my studies, I provide simple and reliable support for personal websites, online applications, documents, and essential computer-related tasks.",
+    servH:"Services", s1:"Personal Website", s2:"Online Application Support", s3:"Document & Computer Support",
+    profH:"Profiles",
+    whyH:"Why choose me", w1:"Clean & Organized", w2:"Careful Work", w3:"Timely Response", w4:"Honest & Sincere",
+    contH:"Get in touch",
+    comH:"Comments", comLead:"Leave a comment below. A GitHub account is needed to comment.",
+    lead:"For any service-related inquiry, please send a message. A reply will be given as soon as possible, In Sha Allah.",
+    fName:"Your name", fNeed:"What do you need?", phNeed:"e.g. a personal website", fMsg:"Message",
+    send:"Send via WhatsApp",
+    copy:"© 2026 Hafez Mohammad Monirul Islam", foot:"Clean • On Time • Sincere",
+    waBtn:"WhatsApp",
+    err:"Please fill in your name, what you need, and a message.",
+    opening:"Opening WhatsApp…",
+    wamsg:["Assalamu Alaikum.","Name: ","Need: ","Message: "],
+    other:"বাংলা"
+  },
+  bn:{
+    title:"হাফেজ মোহাম্মদ মনিরুল ইসলাম",
+    loc:"চট্টগ্রাম, বাংলাদেশ",
+    navAbout:"পরিচিতি", navServ:"সেবা", navWhy:"কেন আমি", navContact:"যোগাযোগ", navComments:"মন্তব্য",
+    greet:"আসসালামু আলাইকুম।", name:"হাফেজ মোহাম্মদ মনিরুল ইসলাম",
+    tag:"পরিচ্ছন্ন কাজ, আন্তরিক প্রচেষ্টা।", cta:"যোগাযোগ করুন",
+    aboutH:"পরিচিতি",
+    about1:"এটি হাফেজ মোহাম্মদ মনিরুল ইসলামের ব্যক্তিগত ওয়েবসাইট। আমি বাংলাদেশের চট্টগ্রামে বসবাসকারী একজন শিক্ষার্থী।",
+    about2:"পড়াশোনার পাশাপাশি আমি ব্যক্তিগত ওয়েবসাইট, অনলাইন অ্যাপ্লিকেশন, ডকুমেন্ট এবং কম্পিউটার-সংক্রান্ত প্রয়োজনীয় কাজে সহজ ও নির্ভরযোগ্য সহায়তা দিয়ে থাকি।",
+    servH:"সেবাসমূহ", s1:"ব্যক্তিগত ওয়েবসাইট", s2:"অনলাইন অ্যাপ্লিকেশন সহায়তা", s3:"ডকুমেন্ট ও কম্পিউটার সহায়তা",
+    profH:"প্রোফাইল",
+    whyH:"কেন আমাকে বেছে নেবেন", w1:"পরিচ্ছন্ন ও গোছানো", w2:"যত্নশীল কাজ", w3:"দ্রুত সাড়া", w4:"সৎ ও আন্তরিক",
+    contH:"যোগাযোগ করুন",
+    comH:"মন্তব্য", comLead:"নিচে আপনার মন্তব্য লিখুন। মন্তব্য করতে একটি GitHub অ্যাকাউন্ট লাগবে।",
+    lead:"সেবা-সংক্রান্ত যেকোনো প্রশ্নে বার্তা পাঠান। ইনশাআল্লাহ যত দ্রুত সম্ভব উত্তর দেওয়া হবে।",
+    fName:"আপনার নাম", fNeed:"আপনার কী প্রয়োজন?", phNeed:"যেমন: একটি ব্যক্তিগত ওয়েবসাইট", fMsg:"বার্তা",
+    send:"হোয়াটসঅ্যাপে পাঠান",
+    copy:"© ২০২৬ হাফেজ মোহাম্মদ মনিরুল ইসলাম", foot:"পরিচ্ছন্ন • সময়মতো • আন্তরিক",
+    waBtn:"হোয়াটসঅ্যাপ",
+    err:"অনুগ্রহ করে নাম, প্রয়োজন এবং বার্তা লিখুন।",
+    opening:"হোয়াটসঅ্যাপ খোলা হচ্ছে…",
+    wamsg:["আসসালামু আলাইকুম।","নাম: ","প্রয়োজন: ","বার্তা: "],
+    other:"English"
+  }
+};
+var cur = "en";
+
+function setLang(l){
+  cur = l;
+  var d = T[l];
+  document.documentElement.lang = l;
+  document.title = d.title;
+  document.querySelectorAll("[data-i18n]").forEach(function(el){
+    var k = el.getAttribute("data-i18n");
+    if(d[k] !== undefined) el.textContent = d[k];
+  });
+  document.querySelectorAll("[data-i18n-ph]").forEach(function(el){
+    el.placeholder = d[el.getAttribute("data-i18n-ph")];
+  });
+  document.getElementById("lang").textContent = d.other;
+  document.getElementById("note").textContent = "";
+  try{ localStorage.setItem("lang", l); }catch(e){}
+}
+
+var box = document.getElementById("profiles");
+PROFILES.forEach(function(p){
+  var a = document.createElement("a");
+  a.href = p[1];
+  a.innerHTML = (ICONS[p[2]] || "") + "<span></span>";
+  a.lastChild.textContent = p[0];
+  if(p[1].indexOf("mailto:") !== 0){ a.target = "_blank"; a.rel = "noopener"; }
+  box.appendChild(a);
+});
+document.getElementById("wa").href = "https://wa.me/" + WHATSAPP_NUMBER;
+
+document.getElementById("lang").addEventListener("click", function(){
+  setLang(cur === "en" ? "bn" : "en");
+});
+
+document.getElementById("form").addEventListener("submit", function(e){
+  e.preventDefault();
+  var d = T[cur];
+  var n = document.getElementById("name").value.trim();
+  var w = document.getElementById("need").value.trim();
+  var m = document.getElementById("msg").value.trim();
+  var note = document.getElementById("note");
+  if(!n || !w || !m){ note.textContent = d.err; return; }
+  var text = d.wamsg[0] + "\n" + d.wamsg[1] + n + "\n" + d.wamsg[2] + w + "\n" + d.wamsg[3] + m;
+  note.textContent = d.opening;
+  window.open("https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(text), "_blank", "noopener");
+});
+
+if(GOATCOUNTER_CODE){
+  var gc = document.createElement("script");
+  gc.async = true;
+  gc.src = "https://gc.zgo.at/count.js";
+  gc.setAttribute("data-goatcounter", "https://" + GOATCOUNTER_CODE + ".goatcounter.com/count");
+  document.body.appendChild(gc);
+}
+
+if(GISCUS.repo && GISCUS.repoId && GISCUS.categoryId){
+  document.getElementById("comments").hidden = false;
+  document.getElementById("navComments").hidden = false;
+  var g = document.createElement("script");
+  g.src = "https://giscus.app/client.js";
+  g.async = true;
+  g.crossOrigin = "anonymous";
+  var attrs = {
+    "data-repo":GISCUS.repo, "data-repo-id":GISCUS.repoId,
+    "data-category":GISCUS.category, "data-category-id":GISCUS.categoryId,
+    "data-mapping":"pathname", "data-strict":"0", "data-reactions-enabled":"1",
+    "data-emit-metadata":"0", "data-input-position":"top", "data-theme":"dark", "data-lang":"en"
+  };
+  Object.keys(attrs).forEach(function(k){ g.setAttribute(k, attrs[k]); });
+  document.getElementById("giscus-box").appendChild(g);
+}
+
+var saved = null;
+try{ saved = localStorage.getItem("lang"); }catch(e){}
+if(saved === "bn") setLang("bn");
+</script>
 </body>
 </html>
