@@ -3,14 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>document.documentElement.className="js"</script>
 <title>Hafez Mohammad Monirul Islam</title>
-<meta name="description" content="Personal website of Hafez Mohammad Monirul Islam, Chattogram, Bangladesh. Personal websites, online application support, document and computer support.">
+<meta name="description" content="Personal website of Hafez Mohammad Monirul Islam, an aspiring full-stack developer from Chattogram, Bangladesh.">
 <meta name="theme-color" content="#0E4D44">
 <link rel="canonical" href="https://monirul-islam25.github.io/mypersonal-demo/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Hafez Mohammad Monirul Islam">
 <meta property="og:title" content="Hafez Mohammad Monirul Islam">
-<meta property="og:description" content="Clean Work, Sincere Effort. Personal websites, online application support, document and computer support.">
+<meta property="og:description" content="Clean Work, Sincere Effort. An aspiring full-stack developer from Chattogram, Bangladesh.">
 <meta property="og:url" content="https://monirul-islam25.github.io/mypersonal-demo/">
 <meta property="og:image" content="https://monirul-islam25.github.io/mypersonal-demo/photo.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -62,6 +63,8 @@ h2{font-size:clamp(1.7rem,4vw,2.3rem);margin-bottom:1.5rem}
 .hero .greet{font-size:1.15rem;opacity:.9;margin:0 0 1.25rem}
 .hero h1{font-size:clamp(2.3rem,8vw,5rem);font-weight:700;max-width:14ch;letter-spacing:-.02em;line-height:1.1}
 :root[lang="bn"] .hero h1{letter-spacing:0;line-height:1.25;max-width:16ch}
+.hero .inst{margin:1rem 0 0;font-size:1.05rem;opacity:.85}
+.hero .inst+.tag{margin-top:1.25rem}
 .hero .tag{margin:1.75rem 0 2rem;font-family:var(--serif);font-size:clamp(1.2rem,3vw,1.6rem);font-weight:500;opacity:.95;border-left:3px solid var(--gold);padding-left:1rem}
 .btn{display:inline-block;font:700 1rem var(--sans);text-decoration:none;border:0;cursor:pointer;
   padding:.85rem 1.5rem;border-radius:.6rem;background:var(--gold);color:#1a1405}
@@ -76,20 +79,31 @@ h2{font-size:clamp(1.7rem,4vw,2.3rem);margin-bottom:1.5rem}
 .about p{max-width:42rem;font-size:1.15rem;color:var(--muted)}
 .about p:first-of-type{color:var(--ink)}
 
-.list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.list li{padding:1.1rem 0;border-bottom:1px solid var(--line);font-family:var(--serif);font-size:1.35rem;font-weight:500}
-.split{display:grid;gap:3rem}
-@media(min-width:820px){.split{grid-template-columns:1fr 1fr}}
-#services{padding-top:0}
 
+#journey,#skills{padding-top:0}
+.tl{list-style:none;margin:0;padding:0 0 0 1.6rem;border-left:2px solid var(--line);max-width:42rem;display:grid;gap:1.75rem}
+.tl li{position:relative;display:grid;gap:.15rem}
+.tl li::before{content:"";position:absolute;left:calc(-1.6rem - 7px);top:.5rem;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--line)}
+.tl li.done::before{background:var(--gold);border-color:var(--gold)}
+.tl li.now::before{border-color:var(--gold);animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(224,178,90,.6)}70%,100%{box-shadow:0 0 0 10px rgba(224,178,90,0)}}
+.tl b{font:500 1.3rem var(--serif)}
+.tl span{color:var(--muted)}
+.tl .st{font-style:normal;font-size:.78rem;letter-spacing:.05em;text-transform:uppercase;color:var(--gold)}
+.skills{list-style:none;margin:0;padding:0;display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr))}
+.skills li{background:var(--surface);border:1px solid var(--line);border-radius:.9rem;padding:1.1rem 1.2rem;display:grid;gap:.5rem;transition:border-color .25s,transform .25s}
+.skills li:hover{border-color:var(--gold)}
+.skills b{font:500 1.2rem var(--serif)}
+.skills .lv{justify-self:start;font-size:.85rem;padding:.15rem .75rem;border-radius:2rem;background:var(--soft);color:var(--gold)}
 .why{background:var(--soft)}
 .why ul{list-style:none;margin:0;padding:0;display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr))}
-.why li{font-family:var(--serif);font-size:1.3rem;font-weight:500;padding-left:1rem;border-left:3px solid var(--gold)}
+.why li{transition:padding-left .25s ease,color .25s ease;font-family:var(--serif);font-size:1.3rem;font-weight:500;padding-left:1rem;border-left:3px solid var(--gold)}
 
-.profiles{display:flex;flex-wrap:wrap;gap:.6rem}
-.profiles a{display:inline-flex;align-items:center;gap:.55rem;text-decoration:none;border:1px solid var(--line);background:var(--surface);padding:.5rem 1rem;border-radius:2rem;font-weight:500}
-.profiles a:hover{border-color:var(--gold);color:var(--gold)}
-.profiles svg{width:1.2rem;height:1.2rem;fill:currentColor;flex:none}
+.profiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(9.5rem,1fr));gap:1rem 1.5rem;justify-items:start}
+.profiles a{display:inline-flex;align-items:center;gap:.9rem;text-decoration:none;font-size:1.1rem;font-weight:500;color:var(--muted);transition:color .2s}
+.profiles a:hover{color:var(--gold)}
+.profiles svg{width:2.5rem;height:2.5rem;padding:.6rem;border-radius:50%;background:var(--ink);color:var(--bg);fill:currentColor;flex:none;transition:background .2s,transform .25s ease}
+.profiles a:hover svg{background:var(--gold);transform:translateY(-3px) scale(1.06)}
 
 .contact{background:var(--surface);border-top:1px solid var(--line)}
 .contact p.lead{max-width:36rem;color:var(--muted);margin:-.5rem 0 1.75rem}
@@ -102,8 +116,8 @@ form .btn{justify-self:start}
 
 .comments{border-top:1px solid var(--line)}
 .comments p.lead{max-width:36rem;color:var(--muted);margin:-.5rem 0 1.75rem}
-footer{padding:2.5rem 0;color:var(--muted);font-size:.95rem}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 2rem}
+footer{padding:3rem 0 5.5rem;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
+footer .fbar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 2rem;border-top:1px solid var(--line);margin-top:2.5rem;padding-top:1.5rem}
 footer p{margin:0}
 
 .wa{position:fixed;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));z-index:20;
@@ -111,11 +125,22 @@ footer p{margin:0}
   font-weight:700;padding:.75rem 1.1rem;border-radius:3rem;box-shadow:0 6px 20px rgba(0,0,0,.25)}
 .wa svg{width:1.5rem;height:1.5rem;fill:currentColor}
 .wa:hover{filter:brightness(1.06)}
+.wa::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:0 0 0 0 rgba(37,211,102,.55);animation:ping 2.8s ease-out infinite;pointer-events:none}
+@keyframes ping{70%,100%{box-shadow:0 0 0 14px rgba(37,211,102,0)}}
+.js .reveal{opacity:0}
+.js .reveal.in{opacity:1;animation:revealIn .7s cubic-bezier(.2,.7,.2,1) var(--d,0s) backwards}
+@keyframes revealIn{from{opacity:0;transform:translateY(24px)}}
+@media(hover:hover){.why li:hover{padding-left:.6rem;color:var(--gold)}
+.skills li:hover{transform:translateY(-3px)}}
 @media(max-width:480px){.wa span{display:none}.wa{padding:.9rem}}
 
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .rise{animation:none;opacity:1;transform:none}
+  .js .reveal{opacity:1}
+  .js .reveal.in{animation:none}
+  .wa::after{animation:none}
+  .tl li.now::before{animation:none}
 }
 </style>
 </head>
@@ -126,8 +151,9 @@ footer p{margin:0}
     <a class="brand" href="#" aria-label="Top">HM</a>
     <div class="links">
       <a href="#about" data-i18n="navAbout">About</a>
-      <a href="#services" data-i18n="navServ">Services</a>
-      <a href="#why" data-i18n="navWhy">Why me</a>
+      <a href="#journey" data-i18n="navJourney">Journey</a>
+      <a href="#skills" data-i18n="navSkills">Skills</a>
+      <a href="#why" data-i18n="navWhy">Values</a>
       <a href="#contact" data-i18n="navContact">Contact</a>
       <a href="#comments" id="navComments" data-i18n="navComments" hidden>Comments</a>
     </div>
@@ -144,8 +170,9 @@ footer p{margin:0}
       <div>
         <p class="greet rise d1" data-i18n="greet">Assalamu Alaikum.</p>
         <h1 class="rise d2" data-i18n="name">Hafez Mohammad Monirul Islam</h1>
+        <p class="inst rise d3" data-i18n="inst">Alim (HSC), Jamia Ahmadia Sunnia Kamil Madrasa</p>
         <p class="tag rise d3" data-i18n="tag">Clean Work, Sincere Effort.</p>
-        <a class="btn rise d4" href="#contact" data-i18n="cta">Get in touch</a>
+        <a class="btn rise d4" href="#about" data-i18n="cta">About me</a>
       </div>
             <figure class="photo rise d5" id="photo"><span>HM</span><img src="photo.jpg" alt="Hafez Mohammad Monirul Islam" onerror="this.remove()"></figure>
     </div>
@@ -156,35 +183,43 @@ footer p{margin:0}
   <section class="about" id="about">
     <div class="wrap">
       <h2 data-i18n="aboutH">About</h2>
-      <p data-i18n="about1">This is the personal website of Hafez Mohammad Monirul Islam, a student based in Chattogram, Bangladesh.</p>
-      <p data-i18n="about2">Alongside my studies, I provide simple and reliable support for personal websites, online applications, documents, and essential computer-related tasks.</p>
+      <p data-i18n="about1">Hi, I'm Mohammad Monirul Islam, an aspiring Full-Stack Developer from Bangladesh. I enjoy building clean, user-friendly websites and paying attention to the small details that make a digital product feel thoughtful and reliable. I also bring a creative eye for graphic design.</p>
+      <p data-i18n="about2">I completed my Alim (HSC) at Jamia Ahmadia Sunnia Kamil Madrasa and am now preparing for university admission, while building my development skills through structured courses and hands-on practice. I work with HTML and CSS, I'm learning JavaScript, and I'm expanding my skills in modern web technologies, graphic design, and essential computing skills.</p>
+      <p data-i18n="about3">In my free time, I enjoy traveling, spending time with family, learning new skills, and experimenting with small projects.</p>
     </div>
   </section>
 
-  <section id="services">
-    <div class="wrap split">
-      <div>
-        <h2 data-i18n="servH">Services</h2>
-        <ul class="list">
-          <li data-i18n="s1">Personal Website</li>
-          <li data-i18n="s2">Online Application Support</li>
-          <li data-i18n="s3">Document &amp; Computer Support</li>
-        </ul>
-      </div>
-      <div>
-        <h2 data-i18n="profH">Profiles</h2>
-        <nav class="profiles" id="profiles" aria-label="Profiles"></nav>
-      </div>
+  <section id="journey">
+    <div class="wrap">
+      <h2 data-i18n="jH">My Journey</h2>
+      <ol class="tl">
+        <li class="done"><em class="st" data-i18n="stDone">Completed</em><b data-i18n="j1t">Alim (HSC)</b><span data-i18n="j1d">Jamia Ahmadia Sunnia Kamil Madrasa</span></li>
+        <li class="now"><em class="st" data-i18n="stNow">In progress</em><b data-i18n="j2t">Preparing for university admission</b><span data-i18n="j2d">Working towards the next step in my studies.</span></li>
+        <li class="now"><em class="st" data-i18n="stNow">In progress</em><b data-i18n="j3t">Learning web development</b><span data-i18n="j3d">HTML and CSS in practice, JavaScript next.</span></li>
+        <li class="next"><em class="st" data-i18n="stNext">Next</em><b data-i18n="j4t">Becoming a full-stack developer</b><span data-i18n="j4d">Growing into more languages and building real projects.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2 data-i18n="skH">Skills</h2>
+      <ul class="skills">
+        <li><b>HTML &amp; CSS</b><span class="lv" data-i18n="lvA">Working knowledge</span></li>
+        <li><b>JavaScript</b><span class="lv" data-i18n="lvB">Learning</span></li>
+        <li><b data-i18n="sk3">Graphic Design</b><span class="lv" data-i18n="lvB">Learning</span></li>
+        <li><b data-i18n="sk4">Computer Skills</b><span class="lv" data-i18n="lvC">Growing</span></li>
+      </ul>
     </div>
   </section>
 
   <section class="why" id="why">
     <div class="wrap">
-      <h2 data-i18n="whyH">Why choose me</h2>
+      <h2 data-i18n="whyH">What I value</h2>
       <ul>
         <li data-i18n="w1">Clean &amp; Organized</li>
         <li data-i18n="w2">Careful Work</li>
-        <li data-i18n="w3">Timely Response</li>
+        <li data-i18n="w3">Always Learning</li>
         <li data-i18n="w4">Honest &amp; Sincere</li>
       </ul>
     </div>
@@ -192,14 +227,14 @@ footer p{margin:0}
 
   <section class="contact" id="contact">
     <div class="wrap">
-      <h2 data-i18n="contH">Get in touch</h2>
-      <p class="lead" data-i18n="lead">For any service-related inquiry, please send a message. A reply will be given as soon as possible, In Sha Allah.</p>
+      <h2 data-i18n="contH">Say hello</h2>
+      <p class="lead" data-i18n="lead">Want to say hello, ask something or share an idea? Send me a message and I will reply as soon as I can, In Sha Allah.</p>
       <form id="form" novalidate>
         <label><span data-i18n="fName">Your name</span>
           <input id="name" type="text" autocomplete="name" required>
         </label>
-        <label><span data-i18n="fNeed">What do you need?</span>
-          <input id="need" type="text" data-i18n-ph="phNeed" placeholder="e.g. a personal website" required>
+        <label><span data-i18n="fNeed">Subject</span>
+          <input id="need" type="text" data-i18n-ph="phNeed" placeholder="e.g. Assalamu Alaikum" required>
         </label>
         <label><span data-i18n="fMsg">Message</span>
           <textarea id="msg" required></textarea>
@@ -220,11 +255,17 @@ footer p{margin:0}
 
 <footer>
   <div class="wrap">
-    <div>
-      <p data-i18n="copy">&copy; 2026 Hafez Mohammad Monirul Islam</p>
-      <p data-i18n="loc">Chattogram, Bangladesh</p>
+    <div class="fprof">
+      <h2 data-i18n="profH">Profiles</h2>
+      <nav class="profiles" id="profiles" aria-label="Profiles"></nav>
     </div>
-    <p data-i18n="foot">Clean &bull; On Time &bull; Sincere</p>
+    <div class="fbar">
+      <div>
+        <p data-i18n="copy">&copy; 2026 Hafez Mohammad Monirul Islam</p>
+        <p data-i18n="loc">Chattogram, Bangladesh</p>
+      </div>
+      <p data-i18n="foot">Clean &bull; On Time &bull; Sincere</p>
+    </div>
   </div>
 </footer>
 
@@ -261,49 +302,63 @@ var T = {
   en:{
     title:"Hafez Mohammad Monirul Islam",
     loc:"Chattogram, Bangladesh",
-    navAbout:"About", navServ:"Services", navWhy:"Why me", navContact:"Contact", navComments:"Comments",
+    navAbout:"About", navJourney:"Journey", navSkills:"Skills", navWhy:"Values", navContact:"Contact", navComments:"Comments",
     greet:"Assalamu Alaikum.", name:"Hafez Mohammad Monirul Islam",
-    tag:"Clean Work, Sincere Effort.", cta:"Get in touch",
+    inst:"Alim (HSC), Jamia Ahmadia Sunnia Kamil Madrasa",
+    tag:"Clean Work, Sincere Effort.", cta:"About me",
     aboutH:"About",
-    about1:"This is the personal website of Hafez Mohammad Monirul Islam, a student based in Chattogram, Bangladesh.",
-    about2:"Alongside my studies, I provide simple and reliable support for personal websites, online applications, documents, and essential computer-related tasks.",
-    servH:"Services", s1:"Personal Website", s2:"Online Application Support", s3:"Document & Computer Support",
+    about1:"Hi, I'm Mohammad Monirul Islam, an aspiring Full-Stack Developer from Bangladesh. I enjoy building clean, user-friendly websites and paying attention to the small details that make a digital product feel thoughtful and reliable. I also bring a creative eye for graphic design.",
+    about2:"I completed my Alim (HSC) at Jamia Ahmadia Sunnia Kamil Madrasa and am now preparing for university admission, while building my development skills through structured courses and hands-on practice. I work with HTML and CSS, I'm learning JavaScript, and I'm expanding my skills in modern web technologies, graphic design, and essential computing skills.",
+    about3:"In my free time, I enjoy traveling, spending time with family, learning new skills, and experimenting with small projects.",
+    jH:"My Journey", stDone:"Completed", stNow:"In progress", stNext:"Next",
+    j1t:"Alim (HSC)", j1d:"Jamia Ahmadia Sunnia Kamil Madrasa",
+    j2t:"Preparing for university admission", j2d:"Working towards the next step in my studies.",
+    j3t:"Learning web development", j3d:"HTML and CSS in practice, JavaScript next.",
+    j4t:"Becoming a full-stack developer", j4d:"Growing into more languages and building real projects.",
+    skH:"Skills", sk3:"Graphic Design", sk4:"Computer Skills", lvA:"Working knowledge", lvB:"Learning", lvC:"Growing",
     profH:"Profiles",
-    whyH:"Why choose me", w1:"Clean & Organized", w2:"Careful Work", w3:"Timely Response", w4:"Honest & Sincere",
-    contH:"Get in touch",
+    whyH:"What I value", w1:"Clean & Organized", w2:"Careful Work", w3:"Always Learning", w4:"Honest & Sincere",
+    contH:"Say hello",
     comH:"Comments", comLead:"Leave a comment below. A GitHub account is needed to comment.",
-    lead:"For any service-related inquiry, please send a message. A reply will be given as soon as possible, In Sha Allah.",
-    fName:"Your name", fNeed:"What do you need?", phNeed:"e.g. a personal website", fMsg:"Message",
+    lead:"Want to say hello, ask something or share an idea? Send me a message and I will reply as soon as I can, In Sha Allah.",
+    fName:"Your name", fNeed:"Subject", phNeed:"e.g. Assalamu Alaikum", fMsg:"Message",
     send:"Send via WhatsApp",
     copy:"© 2026 Hafez Mohammad Monirul Islam", foot:"Clean • On Time • Sincere",
     waBtn:"WhatsApp",
-    err:"Please fill in your name, what you need, and a message.",
+    err:"Please fill in your name, a subject, and a message.",
     opening:"Opening WhatsApp…",
-    wamsg:["Assalamu Alaikum.","Name: ","Need: ","Message: "],
+    wamsg:["Assalamu Alaikum.","Name: ","Subject: ","Message: "],
     other:"বাংলা"
   },
   bn:{
     title:"হাফেজ মোহাম্মদ মনিরুল ইসলাম",
     loc:"চট্টগ্রাম, বাংলাদেশ",
-    navAbout:"পরিচিতি", navServ:"সেবা", navWhy:"কেন আমি", navContact:"যোগাযোগ", navComments:"মন্তব্য",
+    navAbout:"পরিচিতি", navJourney:"যাত্রা", navSkills:"দক্ষতা", navWhy:"মূল্যবোধ", navContact:"যোগাযোগ", navComments:"মন্তব্য",
     greet:"আসসালামু আলাইকুম।", name:"হাফেজ মোহাম্মদ মনিরুল ইসলাম",
-    tag:"পরিচ্ছন্ন কাজ, আন্তরিক প্রচেষ্টা।", cta:"যোগাযোগ করুন",
+    inst:"আলিম, জামেয়া আহমদিয়া সুন্নিয়া কামিল মাদ্রাসা",
+    tag:"পরিচ্ছন্ন কাজ, আন্তরিক প্রচেষ্টা।", cta:"আমার সম্পর্কে",
     aboutH:"পরিচিতি",
-    about1:"এটি হাফেজ মোহাম্মদ মনিরুল ইসলামের ব্যক্তিগত ওয়েবসাইট। আমি বাংলাদেশের চট্টগ্রামে বসবাসকারী একজন শিক্ষার্থী।",
-    about2:"পড়াশোনার পাশাপাশি আমি ব্যক্তিগত ওয়েবসাইট, অনলাইন অ্যাপ্লিকেশন, ডকুমেন্ট এবং কম্পিউটার-সংক্রান্ত প্রয়োজনীয় কাজে সহজ ও নির্ভরযোগ্য সহায়তা দিয়ে থাকি।",
-    servH:"সেবাসমূহ", s1:"ব্যক্তিগত ওয়েবসাইট", s2:"অনলাইন অ্যাপ্লিকেশন সহায়তা", s3:"ডকুমেন্ট ও কম্পিউটার সহায়তা",
+    about1:"আমি মোহাম্মদ মনিরুল ইসলাম, বাংলাদেশের একজন উদীয়মান ফুল-স্ট্যাক ডেভেলপার। আমি পরিচ্ছন্ন ও ব্যবহারবান্ধব ওয়েবসাইট তৈরি করতে ভালোবাসি এবং ছোট ছোট খুঁটিনাটির দিকে নজর দিই, যা একটি ডিজিটাল পণ্যকে যত্নশীল ও নির্ভরযোগ্য করে তোলে। গ্রাফিক ডিজাইনের প্রতিও আমার সৃজনশীল দৃষ্টি আছে।",
+    about2:"আমি জামেয়া আহমদিয়া সুন্নিয়া কামিল মাদ্রাসা থেকে আলিম (এইচএসসি সমমান) সম্পন্ন করেছি এবং এখন বিশ্ববিদ্যালয়ে ভর্তির প্রস্তুতি নিচ্ছি। পাশাপাশি কোর্স ও হাতে-কলমে অনুশীলনের মাধ্যমে ডেভেলপমেন্ট দক্ষতা গড়ে তুলছি। আমি HTML ও CSS নিয়ে কাজ করি, JavaScript শিখছি এবং আধুনিক ওয়েব প্রযুক্তি, গ্রাফিক ডিজাইন ও কম্পিউটারের প্রয়োজনীয় দক্ষতায় নিজেকে আরও বিস্তৃত করছি।",
+    about3:"অবসর সময়ে আমি ভ্রমণ করতে, পরিবারের সঙ্গে সময় কাটাতে, নতুন দক্ষতা শিখতে এবং ছোট ছোট প্রজেক্ট নিয়ে পরীক্ষা-নিরীক্ষা করতে ভালোবাসি।",
+    jH:"আমার যাত্রা", stDone:"সম্পন্ন", stNow:"চলমান", stNext:"পরবর্তী",
+    j1t:"আলিম (এইচএসসি সমমান)", j1d:"জামেয়া আহমদিয়া সুন্নিয়া কামিল মাদ্রাসা",
+    j2t:"বিশ্ববিদ্যালয় ভর্তির প্রস্তুতি", j2d:"পড়াশোনার পরবর্তী ধাপের জন্য প্রস্তুতি নিচ্ছি।",
+    j3t:"ওয়েব ডেভেলপমেন্ট শেখা", j3d:"HTML ও CSS হাতে-কলমে, এরপর JavaScript।",
+    j4t:"ফুল-স্ট্যাক ডেভেলপার হওয়া", j4d:"আরও ভাষা শিখে বাস্তব প্রজেক্ট বানানো।",
+    skH:"দক্ষতা", sk3:"গ্রাফিক ডিজাইন", sk4:"কম্পিউটার দক্ষতা", lvA:"কাজ করছি", lvB:"শিখছি", lvC:"বাড়ছে",
     profH:"প্রোফাইল",
-    whyH:"কেন আমাকে বেছে নেবেন", w1:"পরিচ্ছন্ন ও গোছানো", w2:"যত্নশীল কাজ", w3:"দ্রুত সাড়া", w4:"সৎ ও আন্তরিক",
-    contH:"যোগাযোগ করুন",
+    whyH:"যা আমি মূল্য দিই", w1:"পরিচ্ছন্ন ও গোছানো", w2:"যত্নশীল কাজ", w3:"সবসময় শেখা", w4:"সৎ ও আন্তরিক",
+    contH:"হ্যালো বলুন",
     comH:"মন্তব্য", comLead:"নিচে আপনার মন্তব্য লিখুন। মন্তব্য করতে একটি GitHub অ্যাকাউন্ট লাগবে।",
-    lead:"সেবা-সংক্রান্ত যেকোনো প্রশ্নে বার্তা পাঠান। ইনশাআল্লাহ যত দ্রুত সম্ভব উত্তর দেওয়া হবে।",
-    fName:"আপনার নাম", fNeed:"আপনার কী প্রয়োজন?", phNeed:"যেমন: একটি ব্যক্তিগত ওয়েবসাইট", fMsg:"বার্তা",
+    lead:"হ্যালো বলতে, কিছু জানতে বা কোনো ভাবনা জানাতে চাইলে বার্তা পাঠান। ইনশাআল্লাহ যত দ্রুত সম্ভব উত্তর দেব।",
+    fName:"আপনার নাম", fNeed:"বিষয়", phNeed:"যেমন: আসসালামু আলাইকুম", fMsg:"বার্তা",
     send:"হোয়াটসঅ্যাপে পাঠান",
     copy:"© ২০২৬ হাফেজ মোহাম্মদ মনিরুল ইসলাম", foot:"পরিচ্ছন্ন • সময়মতো • আন্তরিক",
     waBtn:"হোয়াটসঅ্যাপ",
-    err:"অনুগ্রহ করে নাম, প্রয়োজন এবং বার্তা লিখুন।",
+    err:"অনুগ্রহ করে নাম, বিষয় এবং বার্তা লিখুন।",
     opening:"হোয়াটসঅ্যাপ খোলা হচ্ছে…",
-    wamsg:["আসসালামু আলাইকুম।","নাম: ","প্রয়োজন: ","বার্তা: "],
+    wamsg:["আসসালামু আলাইকুম।","নাম: ","বিষয়: ","বার্তা: "],
     other:"English"
   }
 };
@@ -377,6 +432,23 @@ if(GISCUS.repo && GISCUS.repoId && GISCUS.categoryId){
   };
   Object.keys(attrs).forEach(function(k){ g.setAttribute(k, attrs[k]); });
   document.getElementById("giscus-box").appendChild(g);
+}
+
+var targets = document.querySelectorAll("main h2, .about p, .contact .lead, #form, .tl li, .skills li, .why li, .comments .wrap > *, .fprof");
+targets.forEach(function(el){
+  el.classList.add("reveal");
+  var sib = Array.prototype.indexOf.call(el.parentNode.children, el);
+  if(el.tagName === "LI") el.style.setProperty("--d", (sib * 0.09) + "s");
+});
+if("IntersectionObserver" in window){
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); }
+    });
+  }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
+  targets.forEach(function(el){ io.observe(el); });
+}else{
+  targets.forEach(function(el){ el.classList.add("in"); });
 }
 
 var saved = null;
